@@ -64,5 +64,3 @@ To replicate the study or explore the framework, it is recommended to navigate t
 5. **Physical FEA Validation** (4 Validation)
    - What it does: Contains the Abaqus scripts and setup files required to validate the RL agent's predicted optimal designs against explicit physical FE simulations.
    - Usage: Use this folder to run the final ground-truth verification of the predicted structural parameters across the three distinct design zones.
-# Multicriteria-Optimisation-with-ML-framework
-# Multicriteria-Optimisation-with-ML-framework
