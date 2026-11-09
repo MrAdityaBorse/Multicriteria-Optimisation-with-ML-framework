@@ -1,0 +1,379 @@
+1
+
+   Abaqus 2022                                  Date 18-Apr-2026   Time 15:46:33
+   For use by RWTH AACHEN UNIVERSITY under license from Dassault Systemes or its subsidiary.
+
+                                                                                 
+                                                                                 
+ STEP    1     INCREMENT     1     STEP TIME    0.00    
+
+
+                        S T E P       1     C A L C U L A T I O N   O F   E I G E N V A L U E S
+
+                                            F O R   B U C K L I N G   P R E D I C T I O N
+
+
+
+                                                                                          
+
+     THE SUBSPACE ITERATION METHOD IS USED FOR THIS ANALYSIS
+     NUMBER OF EIGENVALUES                      1
+     MAXIMUM NUMBER OF ITERATIONS                    300
+     NUMBER OF VECTORS IN ITERATION                    2
+     THE BUCKLING MODE CONSTRAINTS 
+      ARE DEFINED AS LOAD CASE 2
+                              ONLY INITIAL STRESS EFFECTS ARE INCLUDED IN THE
+                              STIFFNESS MATRIX
+
+     THIS IS A LINEAR PERTURBATION STEP.
+     ALL LOADS ARE DEFINED AS CHANGE IN LOAD TO THE REFERENCE STATE
+
+     EXTRAPOLATION WILL NOT BE USED
+
+     CHARACTERISTIC ELEMENT LENGTH      2.00    
+
+     DETAILS REGARDING ACTUAL SOLUTION WAVEFRONT REQUESTED
+
+     DETAILED OUTPUT OF DIAGNOSTICS TO DATABASE REQUESTED
+
+     PRINT OF INCREMENT NUMBER, TIME, ETC., TO THE MESSAGE FILE EVERY     1  INCREMENTS
+
+     ELEMENT OPERATIONS WILL NOT BE CARRIED OUT IN PARALLEL
+ 
+	SYMMETRIC DIRECT SPARSE SOLVER RUNNING ON
+ 	1 HOST:        1 MPI RANK  x 8 THREADS
+ 	NUMBER OF EQUATIONS:     74412
+ 	NUMBER OF RHS:           1
+ 	NUMBER OF FLOPS:         8.325e+09
+
+     CHECK POINT   START OF SOLVER    
+
+     CHECK POINT  END OF SOLVER       
+
+       ELAPSED USER TIME (SEC)      =  0.70000    
+       ELAPSED SYSTEM TIME (SEC)    =  0.10000    
+       ELAPSED TOTAL CPU TIME (SEC) =  0.80000    
+       ELAPSED WALLCLOCK TIME (SEC) =          0
+ 
+     ITERATION 1
+      1       7.824869e+06     
+      2       1.038784e+08     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 2
+      1       4.304903e+05     
+      2       1.209479e+06     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 3
+      1       2.290923e+05     
+      2       3.999910e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 4
+      1       1.932758e+05     
+      2       2.123824e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 5
+      1       1.790358e+05     
+      2       1.856776e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 6
+      1       1.730275e+05     
+      2       1.766359e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 7
+      1       1.696236e+05     
+      2       1.724683e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 8
+      1       1.677589e+05     
+      2       1.702174e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 9
+      1       1.667617e+05     
+      2       1.688673e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 10
+      1       1.662143e+05     
+      2       1.680119e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 11
+      1       1.658999e+05     
+      2       1.674477e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 12
+      1       1.657091e+05     
+      2       1.670624e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 13
+      1       1.655857e+05     
+      2       1.667908e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 14
+      1       1.655002e+05     
+      2       1.665944e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 15
+      1       1.654367e+05     
+      2       1.664492e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 16
+      1       1.653868e+05     
+      2       1.663401e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 17
+      1       1.653457e+05     
+      2       1.662572e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 18
+      1       1.653109e+05     
+      2       1.661933e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 19
+      1       1.652811e+05     
+      2       1.661438e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 20
+      1       1.652554e+05     
+      2       1.661051e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 21
+      1       1.652331e+05     
+      2       1.660746e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 22
+      1       1.652140e+05     
+      2       1.660503e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 23
+      1       1.651976e+05     
+      2       1.660310e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 24
+      1       1.651835e+05     
+      2       1.660154e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 25
+      1       1.651716e+05     
+      2       1.660029e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 26
+      1       1.651615e+05     
+      2       1.659927e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 27
+      1       1.651529e+05     
+      2       1.659844e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 28
+      1       1.651457e+05     
+      2       1.659776e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 29
+      1       1.651397e+05     
+      2       1.659721e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 30
+      1       1.651346e+05     
+      2       1.659675e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 31
+      1       1.651303e+05     
+      2       1.659637e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 32
+      1       1.651267e+05     
+      2       1.659606e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 33
+      1       1.651238e+05     
+      2       1.659581e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 34
+      1       1.651213e+05     
+      2       1.659559e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 35
+      1       1.651192e+05     
+      2       1.659542e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 36
+      1       1.651175e+05     
+      2       1.659527e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 37
+      1       1.651161e+05     
+      2       1.659515e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 38
+      1       1.651149e+05     
+      2       1.659505e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 39
+      1       1.651139e+05     
+      2       1.659497e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 40
+      1       1.651131e+05     
+      2       1.659490e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 41
+      1       1.651124e+05     
+      2       1.659484e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 42
+      1       1.651118e+05     
+      2       1.659479e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 43
+      1       1.651113e+05     
+      2       1.659475e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 44
+      1       1.651109e+05     
+      2       1.659471e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 45
+      1       1.651106e+05     
+      2       1.659469e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 46
+      1       1.651103e+05     
+      2       1.659466e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 47
+      1       1.651101e+05     
+      2       1.659464e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 48
+      1       1.651099e+05     
+      2       1.659463e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 49
+      1       1.651098e+05     
+      2       1.659461e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 1
+
+
+          THE ANALYSIS HAS BEEN COMPLETED
+
+
+
+     ANALYSIS SUMMARY:
+     TOTAL OF          1  INCREMENTS
+                       0  CUTBACKS IN AUTOMATIC INCREMENTATION
+                       1  ITERATIONS INCLUDING CONTACT ITERATIONS IF PRESENT
+                       1  PASSES THROUGH THE EQUATION SOLVER OF WHICH 
+                       1  INVOLVE MATRIX DECOMPOSITION, INCLUDING
+                       0  DECOMPOSITION(S) OF THE MASS MATRIX
+                       1  REORDERING OF EQUATIONS TO MINIMIZE WAVEFRONT
+                       0  ADDITIONAL RESIDUAL EVALUATIONS FOR LINE SEARCHES
+                       0  ADDITIONAL OPERATOR EVALUATIONS FOR LINE SEARCHES
+                       3  WARNING MESSAGES DURING USER INPUT PROCESSING
+                       0  WARNING MESSAGES DURING ANALYSIS
+                       0  ANALYSIS WARNINGS ARE NUMERICAL PROBLEM MESSAGES
+                       0  ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES
+                       0  ERROR MESSAGES
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =   22.200    
+       SYSTEM TIME (SEC)    =   1.2000    
+       TOTAL CPU TIME (SEC) =   23.400    
+       WALLCLOCK TIME (SEC) =         13

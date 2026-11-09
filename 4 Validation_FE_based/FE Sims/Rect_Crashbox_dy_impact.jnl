@@ -1,0 +1,695 @@
+# -*- coding: mbcs -*-
+from part import *
+from material import *
+from section import *
+from assembly import *
+from step import *
+from interaction import *
+from load import *
+from mesh import *
+from job import *
+from sketch import *
+from visualization import *
+mdb.Model(name='Dy_Model-1')
+mdb.models['Dy_Model-1'].ConstrainedSketch(name='__profile__', sheetSize=200.0)
+mdb.models['Dy_Model-1'].sketches['__profile__'].rectangle(point1=(-34.5, 
+    -34.5), point2=(34.5, 34.5))
+mdb.models['Dy_Model-1'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -10.201717376709, -56.8018226623535), value=69.0, vertex1=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-1'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    56.059871673584, -25.8473930358887), value=69.0, vertex1=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-1'].Part(dimensionality=THREE_D, name='Crashbox_Shell', 
+    type=DEFORMABLE_BODY)
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].BaseShellExtrude(depth=250, 
+    sketch=mdb.models['Dy_Model-1'].sketches['__profile__'])
+del mdb.models['Dy_Model-1'].sketches['__profile__']
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].ReferencePoint(point=(0.0, 
+    0.0, 0.0))
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].features.changeKey(fromName=
+    'RP', toName='RP_CB_Shell')
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].Set(faces=
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ), name='CB_Shell_Body', referencePoints=(
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].referencePoints[2], ))
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].Set(name='RP_CB_Shell', 
+    referencePoints=(
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].referencePoints[2], ))
+mdb.models['Dy_Model-1'].ConstrainedSketch(name='__profile__', sheetSize=250.0)
+mdb.models['Dy_Model-1'].sketches['__profile__'].rectangle(point1=(-100.0, 
+    -100.0), point2=(100.0, 100.0))
+mdb.models['Dy_Model-1'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -41.8057098388672, -116.068862915039), value=200.0, vertex1=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-1'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    123.72932434082, -65.8705978393555), value=200.0, vertex1=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-1'].Part(dimensionality=THREE_D, name='Impactor_Plate', 
+    type=DISCRETE_RIGID_SURFACE)
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].BaseShell(sketch=
+    mdb.models['Dy_Model-1'].sketches['__profile__'])
+del mdb.models['Dy_Model-1'].sketches['__profile__']
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].ReferencePoint(point=(0.0, 
+    0.0, 0.0))
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].features.changeKey(fromName=
+    'RP', toName='RP_Im')
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].Set(name='RP_Im', 
+    referencePoints=(
+    mdb.models['Dy_Model-1'].parts['Impactor_Plate'].referencePoints[2], ))
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].engineeringFeatures.PointMassInertia(
+    alpha=0.0, composite=0.0, mass=0.1, name='Mass_Impactor', region=
+    mdb.models['Dy_Model-1'].parts['Impactor_Plate'].sets['RP_Im'])
+mdb.models['Dy_Model-1'].ConstrainedSketch(name='__profile__', sheetSize=250.0)
+mdb.models['Dy_Model-1'].sketches['__profile__'].rectangle(point1=(-100.0, 
+    -100.0), point2=(100.0, 100.0))
+mdb.models['Dy_Model-1'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -63.8809013366699, -111.226493835449), value=200.0, vertex1=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-1'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    110.933296203613, -26.7671852111816), value=200.0, vertex1=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-1'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-1'].Part(dimensionality=THREE_D, name='Rigid_Wall', type=
+    DISCRETE_RIGID_SURFACE)
+mdb.models['Dy_Model-1'].parts['Rigid_Wall'].BaseShell(sketch=
+    mdb.models['Dy_Model-1'].sketches['__profile__'])
+del mdb.models['Dy_Model-1'].sketches['__profile__']
+mdb.models['Dy_Model-1'].parts['Rigid_Wall'].ReferencePoint(point=(0.0, 0.0, 
+    0.0))
+mdb.models['Dy_Model-1'].parts['Rigid_Wall'].features.changeKey(fromName='RP', 
+    toName='RP_Wall')
+mdb.models['Dy_Model-1'].parts['Rigid_Wall'].Set(name='RP_Wall', 
+    referencePoints=(
+    mdb.models['Dy_Model-1'].parts['Rigid_Wall'].referencePoints[2], ))
+mdb.models['Dy_Model-1'].Material(name='Al_alloy')
+mdb.models['Dy_Model-1'].materials['Al_alloy'].Density(table=((2.7e-09, ), ))
+mdb.models['Dy_Model-1'].materials['Al_alloy'].Elastic(table=((69000.0, 0.33), 
+    ))
+mdb.models['Dy_Model-1'].materials['Al_alloy'].Plastic(scaleStress=None, table=
+    ((80.0, 0.0), (115.0, 0.024), (139.0, 0.049), (150.0, 0.079), (158.0, 
+    0.099), (167.0, 0.124), (171.0, 0.149), (173.0, 0.174)))
+mdb.models['Dy_Model-1'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='Al_alloy', name='CB_Shell_Section', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1.2, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].sets['CB_Shell_Body'], 
+    sectionName='CB_Shell_Section', thicknessAssignment=FROM_SECTION)
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].Surface(name=
+    'CB_Shell_Back_Surf', side1Edges=
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#491 ]', ), ))
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].Surface(name=
+    'CB_Shell_Front_Surf', side1Edges=
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#a44 ]', ), ))
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].Set(edges=
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#a44 ]', ), ), name='CB_Shell_Front')
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].Surface(name='Im_back_surf', 
+    side2Faces=
+    mdb.models['Dy_Model-1'].parts['Impactor_Plate'].faces.getSequenceFromMask(
+    ('[#1 ]', ), ))
+mdb.models['Dy_Model-1'].parts['Rigid_Wall'].Surface(name='Wall_front_surf', 
+    side1Faces=
+    mdb.models['Dy_Model-1'].parts['Rigid_Wall'].faces.getSequenceFromMask((
+    '[#1 ]', ), ))
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=2.0)
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].setMeshControls(algorithm=
+    MEDIAL_AXIS, regions=
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ))
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].generateMesh()
+mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].setElementType(elemTypes=(
+    ElemType(elemCode=S4R, elemLibrary=STANDARD, secondOrderAccuracy=OFF, 
+    hourglassControl=DEFAULT), ElemType(elemCode=S3, elemLibrary=STANDARD)), 
+    regions=(
+    mdb.models['Dy_Model-1'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ), ))
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=10.0)
+mdb.models['Dy_Model-1'].parts['Impactor_Plate'].generateMesh()
+mdb.models['Dy_Model-1'].parts['Rigid_Wall'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=10.0)
+mdb.models['Dy_Model-1'].parts['Rigid_Wall'].generateMesh()
+mdb.models['Dy_Model-1'].rootAssembly.DatumCsysByDefault(CARTESIAN)
+mdb.models['Dy_Model-1'].rootAssembly.Instance(dependent=ON, name=
+    'Crashbox_Shell-1', part=mdb.models['Dy_Model-1'].parts['Crashbox_Shell'])
+mdb.models['Dy_Model-1'].rootAssembly.Instance(dependent=ON, name=
+    'Impactor_Plate-1', part=mdb.models['Dy_Model-1'].parts['Impactor_Plate'])
+mdb.models['Dy_Model-1'].rootAssembly.Instance(dependent=ON, name=
+    'Rigid_Wall-1', part=mdb.models['Dy_Model-1'].parts['Rigid_Wall'])
+mdb.models['Dy_Model-1'].rootAssembly.translate(instanceList=('Rigid_Wall-1', )
+    , vector=(0.0, 0.0, 250))
+mdb.models['Dy_Model-1'].rootAssembly.translate(instanceList=(
+    'Impactor_Plate-1', ), vector=(0.0, 0.0, -10.0))
+mdb.models['Dy_Model-1'].ExplicitDynamicsStep(improvedDtMethod=ON, name=
+    'Impact_loading', previous='Initial', timePeriod=0.05)
+mdb.models['Dy_Model-1'].fieldOutputRequests['F-Output-1'].setValues(variables=
+    ('S', 'SVAVG', 'PE', 'PEVAVG', 'PEEQ', 'PEEQVAVG', 'LE', 'U', 'V', 'A', 
+    'RF', 'CSTRESS', 'CDISP', 'CSLIPR', 'CTANDIR', 'CFORCE', 'CTHICK', 
+    'FSLIPR', 'FSLIP', 'CSTATUS', 'PPRESS'))
+mdb.models['Dy_Model-1'].fieldOutputRequests['F-Output-1'].setValues(
+    numIntervals=20)
+mdb.models['Dy_Model-1'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Contact_CB_Shell_Front', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-1'].rootAssembly.allInstances['Crashbox_Shell-1'].surfaces['CB_Shell_Front_Surf']
+    , sectionPoints=DEFAULT, variables=('CFNM', 'CFN1', 'CFN2', 'CFN3'))
+mdb.models['Dy_Model-1'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Energies_CB_Shell', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-1'].rootAssembly.allInstances['Crashbox_Shell-1'].sets['CB_Shell_Body']
+    , sectionPoints=DEFAULT, variables=('ALLAE', 'ALLCD', 'ALLDC', 'ALLDMD', 
+    'ALLFD', 'ALLIE', 'ALLKE', 'ALLPD', 'ALLSE', 'ALLVD', 'ALLWK', 'ALLCW', 
+    'ALLMW', 'ALLPW', 'ETOTAL'))
+mdb.models['Dy_Model-1'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Mass_CB_Shell', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-1'].rootAssembly.allInstances['Crashbox_Shell-1'].sets['CB_Shell_Body']
+    , sectionPoints=DEFAULT, variables=('MASS', ))
+mdb.models['Dy_Model-1'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Impactor_Disp_V_Acc', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-1'].rootAssembly.allInstances['Impactor_Plate-1'].sets['RP_Im']
+    , sectionPoints=DEFAULT, variables=('A3', 'U3', 'V3'))
+mdb.models['Dy_Model-1'].ContactProperty('Frictional')
+mdb.models['Dy_Model-1'].interactionProperties['Frictional'].TangentialBehavior(
+    dependencies=0, directionality=ISOTROPIC, elasticSlipStiffness=None, 
+    formulation=PENALTY, fraction=0.005, maximumElasticSlip=FRACTION, 
+    pressureDependency=OFF, shearStressLimit=None, slipRateDependency=OFF, 
+    table=((0.25, ), ), temperatureDependency=OFF)
+mdb.models['Dy_Model-1'].interactionProperties['Frictional'].NormalBehavior(
+    allowSeparation=ON, constraintEnforcementMethod=DEFAULT, 
+    pressureOverclosure=HARD)
+mdb.models['Dy_Model-1'].ContactExp(createStepName='Initial', name='Gen_Self')
+mdb.models['Dy_Model-1'].interactions['Gen_Self'].includedPairs.setValuesInStep(
+    stepName='Initial', useAllstar=ON)
+mdb.models['Dy_Model-1'].interactions['Gen_Self'].contactPropertyAssignments.appendInStep(
+    assignments=((GLOBAL, SELF, 'Frictional'), ), stepName='Initial')
+mdb.models['Dy_Model-1'].Tie(adjust=OFF, main=
+    mdb.models['Dy_Model-1'].rootAssembly.instances['Rigid_Wall-1'].surfaces['Wall_front_surf']
+    , name='tie_back', positionTolerance=5.0, positionToleranceMethod=SPECIFIED
+    , secondary=
+    mdb.models['Dy_Model-1'].rootAssembly.instances['Crashbox_Shell-1'].surfaces['CB_Shell_Back_Surf']
+    , thickness=ON, tieRotations=ON)
+mdb.models['Dy_Model-1'].EncastreBC(createStepName='Initial', localCsys=None, 
+    name='Fixed_CB_Shell_Back', region=
+    mdb.models['Dy_Model-1'].rootAssembly.instances['Rigid_Wall-1'].sets['RP_Wall'])
+mdb.models['Dy_Model-1'].DisplacementBC(amplitude=UNSET, createStepName=
+    'Initial', distributionType=UNIFORM, fieldName='', localCsys=None, name=
+    'Disp_CB_Shell_Front', region=
+    mdb.models['Dy_Model-1'].rootAssembly.instances['Impactor_Plate-1'].sets['RP_Im']
+    , u1=SET, u2=SET, u3=UNSET, ur1=SET, ur2=SET, ur3=SET)
+mdb.models['Dy_Model-1'].DisplacementBC(amplitude=UNSET, createStepName=
+    'Initial', distributionType=UNIFORM, fieldName='', localCsys=None, name=
+    'Fixed_CB_Shell_Front', region=
+    mdb.models['Dy_Model-1'].rootAssembly.instances['Crashbox_Shell-1'].sets['CB_Shell_Front']
+    , u1=SET, u2=SET, u3=UNSET, ur1=SET, ur2=SET, ur3=SET)
+mdb.models['Dy_Model-1'].Velocity(distributionType=MAGNITUDE, field='', name=
+    'Impact_Velocity', omega=0.0, region=
+    mdb.models['Dy_Model-1'].rootAssembly.instances['Impactor_Plate-1'].sets['RP_Im']
+    , velocity1=0.0, velocity2=0.0, velocity3=7000)
+mdb.Job(atTime=None, contactPrint=OFF, description='', echoPrint=OFF, 
+    explicitPrecision=SINGLE, getMemoryFromAnalysis=True, historyPrint=OFF, 
+    memory=90, memoryUnits=PERCENTAGE, model='Dy_Model-1', modelPrint=OFF, 
+    multiprocessingMode=DEFAULT, name='Dynamic_Job-1', nodalOutputPrecision=
+    SINGLE, numCpus=8, numDomains=8, numGPUs=0, numThreadsPerMpiProcess=1, 
+    queue=None, resultsFormat=ODB, scratch='', type=ANALYSIS, userSubroutine=''
+    , waitHours=0, waitMinutes=0)
+mdb.jobs['Dynamic_Job-1'].submit(consistencyChecking=OFF, datacheckJob=True)
+mdb.jobs['Dynamic_Job-1'].waitForCompletion()
+mdb.models['Dy_Model-1'].keywordBlock.synchVersions(storeNodesAndElements=
+    False)
+mdb.models['Dy_Model-1'].keywordBlock.replace(80, 
+    '\n** ----------------------------------------------------------------\n** \n*IMPERFECTION,FILE=Eigen_Job-1,STEP=1\n1,0.012\n** STEP: Impact_loading\n**')
+# Save by Aditya on 2026_04_18-15.57.09; build 2022 2021_09_15-19.57.30 176069
+from part import *
+from material import *
+from section import *
+from assembly import *
+from step import *
+from interaction import *
+from load import *
+from mesh import *
+from job import *
+from sketch import *
+from visualization import *
+mdb.jobs['Dynamic_Job-1'].submit(consistencyChecking=OFF)
+mdb.jobs['Dynamic_Job-1'].waitForCompletion()
+mdb.Model(name='Dy_Model-2')
+mdb.models['Dy_Model-2'].ConstrainedSketch(name='__profile__', sheetSize=200.0)
+mdb.models['Dy_Model-2'].sketches['__profile__'].rectangle(point1=(-36.7, 
+    -36.7), point2=(36.7, 36.7))
+mdb.models['Dy_Model-2'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -10.201717376709, -56.8018226623535), value=73.4, vertex1=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-2'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    56.059871673584, -25.8473930358887), value=73.4, vertex1=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-2'].Part(dimensionality=THREE_D, name='Crashbox_Shell', 
+    type=DEFORMABLE_BODY)
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].BaseShellExtrude(depth=250, 
+    sketch=mdb.models['Dy_Model-2'].sketches['__profile__'])
+del mdb.models['Dy_Model-2'].sketches['__profile__']
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].ReferencePoint(point=(0.0, 
+    0.0, 0.0))
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].features.changeKey(fromName=
+    'RP', toName='RP_CB_Shell')
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].Set(faces=
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ), name='CB_Shell_Body', referencePoints=(
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].referencePoints[2], ))
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].Set(name='RP_CB_Shell', 
+    referencePoints=(
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].referencePoints[2], ))
+mdb.models['Dy_Model-2'].ConstrainedSketch(name='__profile__', sheetSize=250.0)
+mdb.models['Dy_Model-2'].sketches['__profile__'].rectangle(point1=(-100.0, 
+    -100.0), point2=(100.0, 100.0))
+mdb.models['Dy_Model-2'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -41.8057098388672, -116.068862915039), value=200.0, vertex1=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-2'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    123.72932434082, -65.8705978393555), value=200.0, vertex1=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-2'].Part(dimensionality=THREE_D, name='Impactor_Plate', 
+    type=DISCRETE_RIGID_SURFACE)
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].BaseShell(sketch=
+    mdb.models['Dy_Model-2'].sketches['__profile__'])
+del mdb.models['Dy_Model-2'].sketches['__profile__']
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].ReferencePoint(point=(0.0, 
+    0.0, 0.0))
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].features.changeKey(fromName=
+    'RP', toName='RP_Im')
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].Set(name='RP_Im', 
+    referencePoints=(
+    mdb.models['Dy_Model-2'].parts['Impactor_Plate'].referencePoints[2], ))
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].engineeringFeatures.PointMassInertia(
+    alpha=0.0, composite=0.0, mass=0.1, name='Mass_Impactor', region=
+    mdb.models['Dy_Model-2'].parts['Impactor_Plate'].sets['RP_Im'])
+mdb.models['Dy_Model-2'].ConstrainedSketch(name='__profile__', sheetSize=250.0)
+mdb.models['Dy_Model-2'].sketches['__profile__'].rectangle(point1=(-100.0, 
+    -100.0), point2=(100.0, 100.0))
+mdb.models['Dy_Model-2'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -63.8809013366699, -111.226493835449), value=200.0, vertex1=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-2'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    110.933296203613, -26.7671852111816), value=200.0, vertex1=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-2'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-2'].Part(dimensionality=THREE_D, name='Rigid_Wall', type=
+    DISCRETE_RIGID_SURFACE)
+mdb.models['Dy_Model-2'].parts['Rigid_Wall'].BaseShell(sketch=
+    mdb.models['Dy_Model-2'].sketches['__profile__'])
+del mdb.models['Dy_Model-2'].sketches['__profile__']
+mdb.models['Dy_Model-2'].parts['Rigid_Wall'].ReferencePoint(point=(0.0, 0.0, 
+    0.0))
+mdb.models['Dy_Model-2'].parts['Rigid_Wall'].features.changeKey(fromName='RP', 
+    toName='RP_Wall')
+mdb.models['Dy_Model-2'].parts['Rigid_Wall'].Set(name='RP_Wall', 
+    referencePoints=(
+    mdb.models['Dy_Model-2'].parts['Rigid_Wall'].referencePoints[2], ))
+mdb.models['Dy_Model-2'].Material(name='Al_alloy')
+mdb.models['Dy_Model-2'].materials['Al_alloy'].Density(table=((2.7e-09, ), ))
+mdb.models['Dy_Model-2'].materials['Al_alloy'].Elastic(table=((69000.0, 0.33), 
+    ))
+mdb.models['Dy_Model-2'].materials['Al_alloy'].Plastic(scaleStress=None, table=
+    ((80.0, 0.0), (115.0, 0.024), (139.0, 0.049), (150.0, 0.079), (158.0, 
+    0.099), (167.0, 0.124), (171.0, 0.149), (173.0, 0.174)))
+mdb.models['Dy_Model-2'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='Al_alloy', name='CB_Shell_Section', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=1.64, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].sets['CB_Shell_Body'], 
+    sectionName='CB_Shell_Section', thicknessAssignment=FROM_SECTION)
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].Surface(name=
+    'CB_Shell_Back_Surf', side1Edges=
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#491 ]', ), ))
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].Surface(name=
+    'CB_Shell_Front_Surf', side1Edges=
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#a44 ]', ), ))
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].Set(edges=
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#a44 ]', ), ), name='CB_Shell_Front')
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].Surface(name='Im_back_surf', 
+    side2Faces=
+    mdb.models['Dy_Model-2'].parts['Impactor_Plate'].faces.getSequenceFromMask(
+    ('[#1 ]', ), ))
+mdb.models['Dy_Model-2'].parts['Rigid_Wall'].Surface(name='Wall_front_surf', 
+    side1Faces=
+    mdb.models['Dy_Model-2'].parts['Rigid_Wall'].faces.getSequenceFromMask((
+    '[#1 ]', ), ))
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=2.0)
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].setMeshControls(algorithm=
+    MEDIAL_AXIS, regions=
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ))
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].generateMesh()
+mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].setElementType(elemTypes=(
+    ElemType(elemCode=S4R, elemLibrary=STANDARD, secondOrderAccuracy=OFF, 
+    hourglassControl=DEFAULT), ElemType(elemCode=S3, elemLibrary=STANDARD)), 
+    regions=(
+    mdb.models['Dy_Model-2'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ), ))
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=10.0)
+mdb.models['Dy_Model-2'].parts['Impactor_Plate'].generateMesh()
+mdb.models['Dy_Model-2'].parts['Rigid_Wall'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=10.0)
+mdb.models['Dy_Model-2'].parts['Rigid_Wall'].generateMesh()
+mdb.models['Dy_Model-2'].rootAssembly.DatumCsysByDefault(CARTESIAN)
+mdb.models['Dy_Model-2'].rootAssembly.Instance(dependent=ON, name=
+    'Crashbox_Shell-1', part=mdb.models['Dy_Model-2'].parts['Crashbox_Shell'])
+mdb.models['Dy_Model-2'].rootAssembly.Instance(dependent=ON, name=
+    'Impactor_Plate-1', part=mdb.models['Dy_Model-2'].parts['Impactor_Plate'])
+mdb.models['Dy_Model-2'].rootAssembly.Instance(dependent=ON, name=
+    'Rigid_Wall-1', part=mdb.models['Dy_Model-2'].parts['Rigid_Wall'])
+mdb.models['Dy_Model-2'].rootAssembly.translate(instanceList=('Rigid_Wall-1', )
+    , vector=(0.0, 0.0, 250))
+mdb.models['Dy_Model-2'].rootAssembly.translate(instanceList=(
+    'Impactor_Plate-1', ), vector=(0.0, 0.0, -10.0))
+mdb.models['Dy_Model-2'].ExplicitDynamicsStep(improvedDtMethod=ON, name=
+    'Impact_loading', previous='Initial', timePeriod=0.05)
+mdb.models['Dy_Model-2'].fieldOutputRequests['F-Output-1'].setValues(variables=
+    ('S', 'SVAVG', 'PE', 'PEVAVG', 'PEEQ', 'PEEQVAVG', 'LE', 'U', 'V', 'A', 
+    'RF', 'CSTRESS', 'CDISP', 'CSLIPR', 'CTANDIR', 'CFORCE', 'CTHICK', 
+    'FSLIPR', 'FSLIP', 'CSTATUS', 'PPRESS'))
+mdb.models['Dy_Model-2'].fieldOutputRequests['F-Output-1'].setValues(
+    numIntervals=20)
+mdb.models['Dy_Model-2'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Contact_CB_Shell_Front', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-2'].rootAssembly.allInstances['Crashbox_Shell-1'].surfaces['CB_Shell_Front_Surf']
+    , sectionPoints=DEFAULT, variables=('CFNM', 'CFN1', 'CFN2', 'CFN3'))
+mdb.models['Dy_Model-2'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Energies_CB_Shell', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-2'].rootAssembly.allInstances['Crashbox_Shell-1'].sets['CB_Shell_Body']
+    , sectionPoints=DEFAULT, variables=('ALLAE', 'ALLCD', 'ALLDC', 'ALLDMD', 
+    'ALLFD', 'ALLIE', 'ALLKE', 'ALLPD', 'ALLSE', 'ALLVD', 'ALLWK', 'ALLCW', 
+    'ALLMW', 'ALLPW', 'ETOTAL'))
+mdb.models['Dy_Model-2'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Mass_CB_Shell', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-2'].rootAssembly.allInstances['Crashbox_Shell-1'].sets['CB_Shell_Body']
+    , sectionPoints=DEFAULT, variables=('MASS', ))
+mdb.models['Dy_Model-2'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Impactor_Disp_V_Acc', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-2'].rootAssembly.allInstances['Impactor_Plate-1'].sets['RP_Im']
+    , sectionPoints=DEFAULT, variables=('A3', 'U3', 'V3'))
+mdb.models['Dy_Model-2'].ContactProperty('Frictional')
+mdb.models['Dy_Model-2'].interactionProperties['Frictional'].TangentialBehavior(
+    dependencies=0, directionality=ISOTROPIC, elasticSlipStiffness=None, 
+    formulation=PENALTY, fraction=0.005, maximumElasticSlip=FRACTION, 
+    pressureDependency=OFF, shearStressLimit=None, slipRateDependency=OFF, 
+    table=((0.25, ), ), temperatureDependency=OFF)
+mdb.models['Dy_Model-2'].interactionProperties['Frictional'].NormalBehavior(
+    allowSeparation=ON, constraintEnforcementMethod=DEFAULT, 
+    pressureOverclosure=HARD)
+mdb.models['Dy_Model-2'].ContactExp(createStepName='Initial', name='Gen_Self')
+mdb.models['Dy_Model-2'].interactions['Gen_Self'].includedPairs.setValuesInStep(
+    stepName='Initial', useAllstar=ON)
+mdb.models['Dy_Model-2'].interactions['Gen_Self'].contactPropertyAssignments.appendInStep(
+    assignments=((GLOBAL, SELF, 'Frictional'), ), stepName='Initial')
+mdb.models['Dy_Model-2'].Tie(adjust=OFF, main=
+    mdb.models['Dy_Model-2'].rootAssembly.instances['Rigid_Wall-1'].surfaces['Wall_front_surf']
+    , name='tie_back', positionTolerance=5.0, positionToleranceMethod=SPECIFIED
+    , secondary=
+    mdb.models['Dy_Model-2'].rootAssembly.instances['Crashbox_Shell-1'].surfaces['CB_Shell_Back_Surf']
+    , thickness=ON, tieRotations=ON)
+mdb.models['Dy_Model-2'].EncastreBC(createStepName='Initial', localCsys=None, 
+    name='Fixed_CB_Shell_Back', region=
+    mdb.models['Dy_Model-2'].rootAssembly.instances['Rigid_Wall-1'].sets['RP_Wall'])
+mdb.models['Dy_Model-2'].DisplacementBC(amplitude=UNSET, createStepName=
+    'Initial', distributionType=UNIFORM, fieldName='', localCsys=None, name=
+    'Disp_CB_Shell_Front', region=
+    mdb.models['Dy_Model-2'].rootAssembly.instances['Impactor_Plate-1'].sets['RP_Im']
+    , u1=SET, u2=SET, u3=UNSET, ur1=SET, ur2=SET, ur3=SET)
+mdb.models['Dy_Model-2'].DisplacementBC(amplitude=UNSET, createStepName=
+    'Initial', distributionType=UNIFORM, fieldName='', localCsys=None, name=
+    'Fixed_CB_Shell_Front', region=
+    mdb.models['Dy_Model-2'].rootAssembly.instances['Crashbox_Shell-1'].sets['CB_Shell_Front']
+    , u1=SET, u2=SET, u3=UNSET, ur1=SET, ur2=SET, ur3=SET)
+mdb.models['Dy_Model-2'].Velocity(distributionType=MAGNITUDE, field='', name=
+    'Impact_Velocity', omega=0.0, region=
+    mdb.models['Dy_Model-2'].rootAssembly.instances['Impactor_Plate-1'].sets['RP_Im']
+    , velocity1=0.0, velocity2=0.0, velocity3=7700)
+mdb.Job(atTime=None, contactPrint=OFF, description='', echoPrint=OFF, 
+    explicitPrecision=SINGLE, getMemoryFromAnalysis=True, historyPrint=OFF, 
+    memory=90, memoryUnits=PERCENTAGE, model='Dy_Model-2', modelPrint=OFF, 
+    multiprocessingMode=DEFAULT, name='Dynamic_Job-2', nodalOutputPrecision=
+    SINGLE, numCpus=8, numDomains=8, numGPUs=0, numThreadsPerMpiProcess=1, 
+    queue=None, resultsFormat=ODB, scratch='', type=ANALYSIS, userSubroutine=''
+    , waitHours=0, waitMinutes=0)
+mdb.jobs['Dynamic_Job-2'].submit(consistencyChecking=OFF, datacheckJob=True)
+mdb.jobs['Dynamic_Job-2'].waitForCompletion()
+mdb.models['Dy_Model-2'].keywordBlock.synchVersions(storeNodesAndElements=
+    False)
+mdb.models['Dy_Model-2'].keywordBlock.replace(80, 
+    '\n** ----------------------------------------------------------------\n** \n*IMPERFECTION,FILE=Eigen_Job-2,STEP=1\n1,0.016399999999999998\n** STEP: Impact_loading\n**')
+# Save by Aditya on 2026_04_18-16.07.45; build 2022 2021_09_15-19.57.30 176069
+from part import *
+from material import *
+from section import *
+from assembly import *
+from step import *
+from interaction import *
+from load import *
+from mesh import *
+from job import *
+from sketch import *
+from visualization import *
+mdb.jobs['Dynamic_Job-2'].submit(consistencyChecking=OFF)
+mdb.jobs['Dynamic_Job-2'].waitForCompletion()
+mdb.Model(name='Dy_Model-3')
+mdb.models['Dy_Model-3'].ConstrainedSketch(name='__profile__', sheetSize=200.0)
+mdb.models['Dy_Model-3'].sketches['__profile__'].rectangle(point1=(-25.0, 
+    -25.0), point2=(25.0, 25.0))
+mdb.models['Dy_Model-3'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -10.201717376709, -56.8018226623535), value=50.0, vertex1=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-3'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    56.059871673584, -25.8473930358887), value=50.0, vertex1=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-3'].Part(dimensionality=THREE_D, name='Crashbox_Shell', 
+    type=DEFORMABLE_BODY)
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].BaseShellExtrude(depth=250, 
+    sketch=mdb.models['Dy_Model-3'].sketches['__profile__'])
+del mdb.models['Dy_Model-3'].sketches['__profile__']
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].ReferencePoint(point=(0.0, 
+    0.0, 0.0))
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].features.changeKey(fromName=
+    'RP', toName='RP_CB_Shell')
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].Set(faces=
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ), name='CB_Shell_Body', referencePoints=(
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].referencePoints[2], ))
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].Set(name='RP_CB_Shell', 
+    referencePoints=(
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].referencePoints[2], ))
+mdb.models['Dy_Model-3'].ConstrainedSketch(name='__profile__', sheetSize=250.0)
+mdb.models['Dy_Model-3'].sketches['__profile__'].rectangle(point1=(-100.0, 
+    -100.0), point2=(100.0, 100.0))
+mdb.models['Dy_Model-3'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -41.8057098388672, -116.068862915039), value=200.0, vertex1=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-3'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    123.72932434082, -65.8705978393555), value=200.0, vertex1=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-3'].Part(dimensionality=THREE_D, name='Impactor_Plate', 
+    type=DISCRETE_RIGID_SURFACE)
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].BaseShell(sketch=
+    mdb.models['Dy_Model-3'].sketches['__profile__'])
+del mdb.models['Dy_Model-3'].sketches['__profile__']
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].ReferencePoint(point=(0.0, 
+    0.0, 0.0))
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].features.changeKey(fromName=
+    'RP', toName='RP_Im')
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].Set(name='RP_Im', 
+    referencePoints=(
+    mdb.models['Dy_Model-3'].parts['Impactor_Plate'].referencePoints[2], ))
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].engineeringFeatures.PointMassInertia(
+    alpha=0.0, composite=0.0, mass=0.1, name='Mass_Impactor', region=
+    mdb.models['Dy_Model-3'].parts['Impactor_Plate'].sets['RP_Im'])
+mdb.models['Dy_Model-3'].ConstrainedSketch(name='__profile__', sheetSize=250.0)
+mdb.models['Dy_Model-3'].sketches['__profile__'].rectangle(point1=(-100.0, 
+    -100.0), point2=(100.0, 100.0))
+mdb.models['Dy_Model-3'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    -63.8809013366699, -111.226493835449), value=200.0, vertex1=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[3], vertex2=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[0])
+mdb.models['Dy_Model-3'].sketches['__profile__'].ObliqueDimension(textPoint=(
+    110.933296203613, -26.7671852111816), value=200.0, vertex1=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[2], vertex2=
+    mdb.models['Dy_Model-3'].sketches['__profile__'].vertices[3])
+mdb.models['Dy_Model-3'].Part(dimensionality=THREE_D, name='Rigid_Wall', type=
+    DISCRETE_RIGID_SURFACE)
+mdb.models['Dy_Model-3'].parts['Rigid_Wall'].BaseShell(sketch=
+    mdb.models['Dy_Model-3'].sketches['__profile__'])
+del mdb.models['Dy_Model-3'].sketches['__profile__']
+mdb.models['Dy_Model-3'].parts['Rigid_Wall'].ReferencePoint(point=(0.0, 0.0, 
+    0.0))
+mdb.models['Dy_Model-3'].parts['Rigid_Wall'].features.changeKey(fromName='RP', 
+    toName='RP_Wall')
+mdb.models['Dy_Model-3'].parts['Rigid_Wall'].Set(name='RP_Wall', 
+    referencePoints=(
+    mdb.models['Dy_Model-3'].parts['Rigid_Wall'].referencePoints[2], ))
+mdb.models['Dy_Model-3'].Material(name='Al_alloy')
+mdb.models['Dy_Model-3'].materials['Al_alloy'].Density(table=((2.7e-09, ), ))
+mdb.models['Dy_Model-3'].materials['Al_alloy'].Elastic(table=((69000.0, 0.33), 
+    ))
+mdb.models['Dy_Model-3'].materials['Al_alloy'].Plastic(scaleStress=None, table=
+    ((80.0, 0.0), (115.0, 0.024), (139.0, 0.049), (150.0, 0.079), (158.0, 
+    0.099), (167.0, 0.124), (171.0, 0.149), (173.0, 0.174)))
+mdb.models['Dy_Model-3'].HomogeneousShellSection(idealization=NO_IDEALIZATION, 
+    integrationRule=SIMPSON, material='Al_alloy', name='CB_Shell_Section', 
+    nodalThicknessField='', numIntPts=5, poissonDefinition=DEFAULT, 
+    preIntegrate=OFF, temperature=GRADIENT, thickness=2.0, thicknessField='', 
+    thicknessModulus=None, thicknessType=UNIFORM, useDensity=OFF)
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].SectionAssignment(offset=0.0, 
+    offsetField='', offsetType=MIDDLE_SURFACE, region=
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].sets['CB_Shell_Body'], 
+    sectionName='CB_Shell_Section', thicknessAssignment=FROM_SECTION)
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].Surface(name=
+    'CB_Shell_Back_Surf', side1Edges=
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#491 ]', ), ))
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].Surface(name=
+    'CB_Shell_Front_Surf', side1Edges=
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#a44 ]', ), ))
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].Set(edges=
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].edges.getSequenceFromMask(
+    ('[#a44 ]', ), ), name='CB_Shell_Front')
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].Surface(name='Im_back_surf', 
+    side2Faces=
+    mdb.models['Dy_Model-3'].parts['Impactor_Plate'].faces.getSequenceFromMask(
+    ('[#1 ]', ), ))
+mdb.models['Dy_Model-3'].parts['Rigid_Wall'].Surface(name='Wall_front_surf', 
+    side1Faces=
+    mdb.models['Dy_Model-3'].parts['Rigid_Wall'].faces.getSequenceFromMask((
+    '[#1 ]', ), ))
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=2.0)
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].setMeshControls(algorithm=
+    MEDIAL_AXIS, regions=
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ))
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].generateMesh()
+mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].setElementType(elemTypes=(
+    ElemType(elemCode=S4R, elemLibrary=STANDARD, secondOrderAccuracy=OFF, 
+    hourglassControl=DEFAULT), ElemType(elemCode=S3, elemLibrary=STANDARD)), 
+    regions=(
+    mdb.models['Dy_Model-3'].parts['Crashbox_Shell'].faces.getSequenceFromMask(
+    ('[#f ]', ), ), ))
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=10.0)
+mdb.models['Dy_Model-3'].parts['Impactor_Plate'].generateMesh()
+mdb.models['Dy_Model-3'].parts['Rigid_Wall'].seedPart(deviationFactor=0.1, 
+    minSizeFactor=0.1, size=10.0)
+mdb.models['Dy_Model-3'].parts['Rigid_Wall'].generateMesh()
+mdb.models['Dy_Model-3'].rootAssembly.DatumCsysByDefault(CARTESIAN)
+mdb.models['Dy_Model-3'].rootAssembly.Instance(dependent=ON, name=
+    'Crashbox_Shell-1', part=mdb.models['Dy_Model-3'].parts['Crashbox_Shell'])
+mdb.models['Dy_Model-3'].rootAssembly.Instance(dependent=ON, name=
+    'Impactor_Plate-1', part=mdb.models['Dy_Model-3'].parts['Impactor_Plate'])
+mdb.models['Dy_Model-3'].rootAssembly.Instance(dependent=ON, name=
+    'Rigid_Wall-1', part=mdb.models['Dy_Model-3'].parts['Rigid_Wall'])
+mdb.models['Dy_Model-3'].rootAssembly.translate(instanceList=('Rigid_Wall-1', )
+    , vector=(0.0, 0.0, 250))
+mdb.models['Dy_Model-3'].rootAssembly.translate(instanceList=(
+    'Impactor_Plate-1', ), vector=(0.0, 0.0, -10.0))
+mdb.models['Dy_Model-3'].ExplicitDynamicsStep(improvedDtMethod=ON, name=
+    'Impact_loading', previous='Initial', timePeriod=0.05)
+mdb.models['Dy_Model-3'].fieldOutputRequests['F-Output-1'].setValues(variables=
+    ('S', 'SVAVG', 'PE', 'PEVAVG', 'PEEQ', 'PEEQVAVG', 'LE', 'U', 'V', 'A', 
+    'RF', 'CSTRESS', 'CDISP', 'CSLIPR', 'CTANDIR', 'CFORCE', 'CTHICK', 
+    'FSLIPR', 'FSLIP', 'CSTATUS', 'PPRESS'))
+mdb.models['Dy_Model-3'].fieldOutputRequests['F-Output-1'].setValues(
+    numIntervals=20)
+mdb.models['Dy_Model-3'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Contact_CB_Shell_Front', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-3'].rootAssembly.allInstances['Crashbox_Shell-1'].surfaces['CB_Shell_Front_Surf']
+    , sectionPoints=DEFAULT, variables=('CFNM', 'CFN1', 'CFN2', 'CFN3'))
+mdb.models['Dy_Model-3'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Energies_CB_Shell', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-3'].rootAssembly.allInstances['Crashbox_Shell-1'].sets['CB_Shell_Body']
+    , sectionPoints=DEFAULT, variables=('ALLAE', 'ALLCD', 'ALLDC', 'ALLDMD', 
+    'ALLFD', 'ALLIE', 'ALLKE', 'ALLPD', 'ALLSE', 'ALLVD', 'ALLWK', 'ALLCW', 
+    'ALLMW', 'ALLPW', 'ETOTAL'))
+mdb.models['Dy_Model-3'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Mass_CB_Shell', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-3'].rootAssembly.allInstances['Crashbox_Shell-1'].sets['CB_Shell_Body']
+    , sectionPoints=DEFAULT, variables=('MASS', ))
+mdb.models['Dy_Model-3'].HistoryOutputRequest(createStepName='Impact_loading', 
+    name='Impactor_Disp_V_Acc', rebar=EXCLUDE, region=
+    mdb.models['Dy_Model-3'].rootAssembly.allInstances['Impactor_Plate-1'].sets['RP_Im']
+    , sectionPoints=DEFAULT, variables=('A3', 'U3', 'V3'))
+mdb.models['Dy_Model-3'].ContactProperty('Frictional')
+mdb.models['Dy_Model-3'].interactionProperties['Frictional'].TangentialBehavior(
+    dependencies=0, directionality=ISOTROPIC, elasticSlipStiffness=None, 
+    formulation=PENALTY, fraction=0.005, maximumElasticSlip=FRACTION, 
+    pressureDependency=OFF, shearStressLimit=None, slipRateDependency=OFF, 
+    table=((0.25, ), ), temperatureDependency=OFF)
+mdb.models['Dy_Model-3'].interactionProperties['Frictional'].NormalBehavior(
+    allowSeparation=ON, constraintEnforcementMethod=DEFAULT, 
+    pressureOverclosure=HARD)
+mdb.models['Dy_Model-3'].ContactExp(createStepName='Initial', name='Gen_Self')
+mdb.models['Dy_Model-3'].interactions['Gen_Self'].includedPairs.setValuesInStep(
+    stepName='Initial', useAllstar=ON)
+mdb.models['Dy_Model-3'].interactions['Gen_Self'].contactPropertyAssignments.appendInStep(
+    assignments=((GLOBAL, SELF, 'Frictional'), ), stepName='Initial')
+mdb.models['Dy_Model-3'].Tie(adjust=OFF, main=
+    mdb.models['Dy_Model-3'].rootAssembly.instances['Rigid_Wall-1'].surfaces['Wall_front_surf']
+    , name='tie_back', positionTolerance=5.0, positionToleranceMethod=SPECIFIED
+    , secondary=
+    mdb.models['Dy_Model-3'].rootAssembly.instances['Crashbox_Shell-1'].surfaces['CB_Shell_Back_Surf']
+    , thickness=ON, tieRotations=ON)
+mdb.models['Dy_Model-3'].EncastreBC(createStepName='Initial', localCsys=None, 
+    name='Fixed_CB_Shell_Back', region=
+    mdb.models['Dy_Model-3'].rootAssembly.instances['Rigid_Wall-1'].sets['RP_Wall'])
+mdb.models['Dy_Model-3'].DisplacementBC(amplitude=UNSET, createStepName=
+    'Initial', distributionType=UNIFORM, fieldName='', localCsys=None, name=
+    'Disp_CB_Shell_Front', region=
+    mdb.models['Dy_Model-3'].rootAssembly.instances['Impactor_Plate-1'].sets['RP_Im']
+    , u1=SET, u2=SET, u3=UNSET, ur1=SET, ur2=SET, ur3=SET)
+mdb.models['Dy_Model-3'].DisplacementBC(amplitude=UNSET, createStepName=
+    'Initial', distributionType=UNIFORM, fieldName='', localCsys=None, name=
+    'Fixed_CB_Shell_Front', region=
+    mdb.models['Dy_Model-3'].rootAssembly.instances['Crashbox_Shell-1'].sets['CB_Shell_Front']
+    , u1=SET, u2=SET, u3=UNSET, ur1=SET, ur2=SET, ur3=SET)
+mdb.models['Dy_Model-3'].Velocity(distributionType=MAGNITUDE, field='', name=
+    'Impact_Velocity', omega=0.0, region=
+    mdb.models['Dy_Model-3'].rootAssembly.instances['Impactor_Plate-1'].sets['RP_Im']
+    , velocity1=0.0, velocity2=0.0, velocity3=6900)
+mdb.Job(atTime=None, contactPrint=OFF, description='', echoPrint=OFF, 
+    explicitPrecision=SINGLE, getMemoryFromAnalysis=True, historyPrint=OFF, 
+    memory=90, memoryUnits=PERCENTAGE, model='Dy_Model-3', modelPrint=OFF, 
+    multiprocessingMode=DEFAULT, name='Dynamic_Job-3', nodalOutputPrecision=
+    SINGLE, numCpus=8, numDomains=8, numGPUs=0, numThreadsPerMpiProcess=1, 
+    queue=None, resultsFormat=ODB, scratch='', type=ANALYSIS, userSubroutine=''
+    , waitHours=0, waitMinutes=0)
+mdb.jobs['Dynamic_Job-3'].submit(consistencyChecking=OFF, datacheckJob=True)
+mdb.jobs['Dynamic_Job-3'].waitForCompletion()
+mdb.models['Dy_Model-3'].keywordBlock.synchVersions(storeNodesAndElements=
+    False)
+mdb.models['Dy_Model-3'].keywordBlock.replace(80, 
+    '\n** ----------------------------------------------------------------\n** \n*IMPERFECTION,FILE=Eigen_Job-3,STEP=1\n1,0.02\n** STEP: Impact_loading\n**')
+# Save by Aditya on 2026_04_18-16.15.31; build 2022 2021_09_15-19.57.30 176069

@@ -1,0 +1,277 @@
+1
+
+   Abaqus 2022                                  Date 18-Apr-2026   Time 15:45:16
+   For use by RWTH AACHEN UNIVERSITY under license from Dassault Systemes or its subsidiary.
+
+                                                                                 
+                                                                                 
+ STEP    1     INCREMENT     1     STEP TIME    0.00    
+
+
+                        S T E P       1     C A L C U L A T I O N   O F   E I G E N V A L U E S
+
+                                            F O R   B U C K L I N G   P R E D I C T I O N
+
+
+
+                                                                                          
+
+     THE SUBSPACE ITERATION METHOD IS USED FOR THIS ANALYSIS
+     NUMBER OF EIGENVALUES                      1
+     MAXIMUM NUMBER OF ITERATIONS                    300
+     NUMBER OF VECTORS IN ITERATION                    2
+     THE BUCKLING MODE CONSTRAINTS 
+      ARE DEFINED AS LOAD CASE 2
+                              ONLY INITIAL STRESS EFFECTS ARE INCLUDED IN THE
+                              STIFFNESS MATRIX
+
+     THIS IS A LINEAR PERTURBATION STEP.
+     ALL LOADS ARE DEFINED AS CHANGE IN LOAD TO THE REFERENCE STATE
+
+     EXTRAPOLATION WILL NOT BE USED
+
+     CHARACTERISTIC ELEMENT LENGTH      1.99    
+
+     DETAILS REGARDING ACTUAL SOLUTION WAVEFRONT REQUESTED
+
+     DETAILED OUTPUT OF DIAGNOSTICS TO DATABASE REQUESTED
+
+     PRINT OF INCREMENT NUMBER, TIME, ETC., TO THE MESSAGE FILE EVERY     1  INCREMENTS
+
+     ELEMENT OPERATIONS WILL NOT BE CARRIED OUT IN PARALLEL
+ 
+	SYMMETRIC DIRECT SPARSE SOLVER RUNNING ON
+ 	1 HOST:        1 MPI RANK  x 8 THREADS
+ 	NUMBER OF EQUATIONS:     104172
+ 	NUMBER OF RHS:           1
+ 	NUMBER OF FLOPS:         1.337e+10
+
+     CHECK POINT   START OF SOLVER    
+
+     CHECK POINT  END OF SOLVER       
+
+       ELAPSED USER TIME (SEC)      =  0.90000    
+       ELAPSED SYSTEM TIME (SEC)    =   0.0000    
+       ELAPSED TOTAL CPU TIME (SEC) =  0.90000    
+       ELAPSED WALLCLOCK TIME (SEC) =          0
+ 
+     ITERATION 1
+      1       1.323516e+06     
+      2       1.846896e+06     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 2
+      1       1.536512e+05     
+      2       1.841077e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 3
+      1       5.585378e+04     
+      2       1.077133e+05     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 4
+      1       3.434706e+04     
+      2       5.449494e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 5
+      1       2.990181e+04     
+      2       3.966217e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 6
+      1       2.858189e+04     
+      2       3.643610e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 7
+      1       2.800009e+04     
+      2       3.466234e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 8
+      1       2.767195e+04     
+      2       3.311322e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 9
+      1       2.747204e+04     
+      2       3.166772e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 10
+      1       2.734464e+04     
+      2       3.040430e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 11
+      1       2.726001e+04     
+      2       2.940682e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 12
+      1       2.720115e+04     
+      2       2.869229e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 13
+      1       2.715821e+04     
+      2       2.821845e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 14
+      1       2.712579e+04     
+      2       2.792107e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 15
+      1       2.710126e+04     
+      2       2.774093e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 16
+      1       2.708333e+04     
+      2       2.763377e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 17
+      1       2.707082e+04     
+      2       2.757034e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 18
+      1       2.706246e+04     
+      2       2.753268e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 19
+      1       2.705703e+04     
+      2       2.751016e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 20
+      1       2.705356e+04     
+      2       2.749661e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 21
+      1       2.705135e+04     
+      2       2.748839e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 22
+      1       2.704994e+04     
+      2       2.748337e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 23
+      1       2.704903e+04     
+      2       2.748028e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 24
+      1       2.704845e+04     
+      2       2.747837e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 25
+      1       2.704807e+04     
+      2       2.747717e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 26
+      1       2.704783e+04     
+      2       2.747642e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 27
+      1       2.704767e+04     
+      2       2.747594e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 28
+      1       2.704756e+04     
+      2       2.747564e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 29
+      1       2.704749e+04     
+      2       2.747544e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 30
+      1       2.704744e+04     
+      2       2.747531e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 31
+      1       2.704741e+04     
+      2       2.747523e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 0
+ 
+     ITERATION 32
+      1       2.704739e+04     
+      2       2.747517e+04     
+ 
+     NUMBER OF EIGENVALUES CONVERGED UPTO THIS ITERATION = 1
+
+
+          THE ANALYSIS HAS BEEN COMPLETED
+
+
+
+     ANALYSIS SUMMARY:
+     TOTAL OF          1  INCREMENTS
+                       0  CUTBACKS IN AUTOMATIC INCREMENTATION
+                       1  ITERATIONS INCLUDING CONTACT ITERATIONS IF PRESENT
+                       1  PASSES THROUGH THE EQUATION SOLVER OF WHICH 
+                       1  INVOLVE MATRIX DECOMPOSITION, INCLUDING
+                       0  DECOMPOSITION(S) OF THE MASS MATRIX
+                       1  REORDERING OF EQUATIONS TO MINIMIZE WAVEFRONT
+                       0  ADDITIONAL RESIDUAL EVALUATIONS FOR LINE SEARCHES
+                       0  ADDITIONAL OPERATOR EVALUATIONS FOR LINE SEARCHES
+                       3  WARNING MESSAGES DURING USER INPUT PROCESSING
+                       0  WARNING MESSAGES DURING ANALYSIS
+                       0  ANALYSIS WARNINGS ARE NUMERICAL PROBLEM MESSAGES
+                       0  ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES
+                       0  ERROR MESSAGES
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =   20.900    
+       SYSTEM TIME (SEC)    =   1.6000    
+       TOTAL CPU TIME (SEC) =   22.500    
+       WALLCLOCK TIME (SEC) =         12

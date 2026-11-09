@@ -1,0 +1,221 @@
+Abaqus/Explicit 2022                             DATE 18-Apr-2026  TIME 15:57:19
+-------------------------------------------------------------------------------
+ PREPROCESSOR WARNING MESSAGES
+-------------------------------------------------------------------------------
+
+
+***WARNING: There are 39 warning messages in the data (.dat) file.  Please
+            check the data file for possible errors in the input file.
+
+
+
+***WARNING: In step 1, some facet thicknesses for general contact were reduced
+            from the parent element or specified values due to a large
+            thickness compared to facet dimensions.  The most significant
+            thickness scaling factor was 0.70200 for a facet on parent element
+            7057 of instance CRASHBOX_SHELL-1.  An element set named
+            "WarnElemGContThickReduce" has been created to locate the regions
+            of reduced thickness.
+
+
+***WARNING: In step 1, portions of main surfaces in the general contact domain
+            have been tied together.  Joining disconnected surfaces with *TIE
+            does not alter the surface connectivity and results in a seam in
+            the contact surface.  The nodes along the tied surface perimeters
+            have been added to the node set named  "WarnNodePerimTieSeam".
+
+-------------------------------------------------------------------------------
+           DOMAIN DECOMPOSITION INFORMATION
+-------------------------------------------------------------------------------
+
+
+     DOMAIN 1 HAS 2382 ELEMENTS AND 2532 NODES with WEIGHT 12.498
+
+     DOMAIN 2 HAS 2382 ELEMENTS AND 2533 NODES with WEIGHT 12.504
+
+     DOMAIN 3 HAS 2194 ELEMENTS AND 2311 NODES with WEIGHT 12.499
+
+     DOMAIN 4 HAS 2194 ELEMENTS AND 2310 NODES with WEIGHT 12.499
+
+     DOMAIN 5 HAS 2194 ELEMENTS AND 2310 NODES with WEIGHT 12.499
+
+     DOMAIN 6 HAS 2194 ELEMENTS AND 2309 NODES with WEIGHT 12.499
+
+     DOMAIN 7 HAS 2380 ELEMENTS AND 2529 NODES with WEIGHT 12.498
+
+     DOMAIN 8 HAS 2381 ELEMENTS AND 2531 NODES with WEIGHT 12.504
+
+
+-------------------------------------------------------------------------------
+ MODEL INFORMATION (IN GLOBAL X-Y COORDINATES)
+-------------------------------------------------------------------------------
+
+   Total mass in model = 0.10022
+   Center of mass of model = ( 4.863672E-11,-1.595598E-10,-9.698875E+00)
+
+    Moments of Inertia :
+                 About Center of Mass              About Origin
+      I(XX)          5.407426E+00                  1.483527E+01
+      I(YY)          5.407416E+00                  1.483526E+01
+      I(ZZ)          3.550722E-01                  3.550722E-01
+      I(XY)         -5.753336E-10                 -5.753336E-10
+      I(YZ)          3.969287E-09                  3.814186E-09
+      I(ZX)          1.639525E-10                  2.112301E-10
+
+-------------------------------------------------------------------------------
+ STABLE TIME INCREMENT INFORMATION
+-------------------------------------------------------------------------------
+
+
+  The stable time increment estimate for each element is based on
+  linearization about the initial state.
+
+
+   Initial time increment = 2.90391E-07
+
+   Statistics for all elements:
+      Mean = 2.90397E-07
+      Standard deviation = 0.0000
+
+   Most critical elements:
+    Element number   Rank    Time increment   Increment ratio
+    (Instance name)
+   ----------------------------------------------------------
+        2922          1       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+        2923          2       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+        2924          3       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+        7020          4       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+       11672          5       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+       11673          6       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+       11674          7       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+       15766          8       2.903910E-07      1.000000E+00
+    CRASHBOX_SHELL-1
+       15808          9       2.903911E-07      9.999999E-01
+    CRASHBOX_SHELL-1
+       15769         10       2.903911E-07      9.999999E-01
+    CRASHBOX_SHELL-1
+
+
+  Instance name for the most critical element will be printed if the critical
+  element changes or at the beginning of a new page.
+
+
+-------------------------------------------------------------------------------
+
+  INFORMATION REGARDING INITIAL CONTACT OVERCLOSURES FOR NEWLY DEFINED GENERAL
+  CONTACT INTERACTIONS IN STEP 1
+
+-------------------------------------------------------------------------------
+
+  No initial node-face or edge-edge overclosures found.
+
+
+  No nodal position adjustments have been made.
+
+
+  No unresolved initial node-face or edge-edge overclosures found.
+
+
+Abaqus/Explicit 2022                             DATE 18-Apr-2026  TIME 15:57:24
+
+The single precision Abaqus/Explicit executable will be used in this analysis.
+
+The model has been decomposed into 8 domains.
+Domain level parallelization will be used with 8 processors.
+
+-------------------------------------------------------------------------------
+ SOLUTION PROGRESS
+-------------------------------------------------------------------------------
+
+ STEP 1  ORIGIN 0.0000
+
+  Total memory used for step 1 is approximately 106.6 megabytes.
+  Global time estimation algorithm will be used.
+  Scaling factor:  1.0000
+              STEP     TOTAL      WALL      STABLE    CRITICAL    KINETIC      TOTAL
+INCREMENT     TIME      TIME      TIME   INCREMENT     ELEMENT     ENERGY     ENERGY
+        0  0.000E+00 0.000E+00  00:00:00 2.904E-07        7020  2.450E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   0, of   20, at step time 0.000E+00
+     7879  2.500E-03 2.500E-03  00:00:11 3.141E-07        4376  2.287E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   1, of   20, at step time 2.500E-03
+    18250  5.000E-03 5.000E-03  00:00:27 2.069E-07       12496  2.127E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   2, of   20, at step time 5.000E-03
+    31431  7.500E-03 7.500E-03  00:00:47 1.970E-07       12496  2.018E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   3, of   20, at step time 7.500E-03
+    45859  1.000E-02 1.000E-02  00:01:11 1.604E-07        3780  1.841E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   4, of   20, at step time 1.000E-02
+    61455  1.250E-02 1.250E-02  00:01:37 1.606E-07        3780  1.744E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   5, of   20, at step time 1.250E-02
+    77054  1.500E-02 1.500E-02  00:02:04 1.605E-07        3780  1.629E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   6, of   20, at step time 1.500E-02
+    92661  1.750E-02 1.750E-02  00:02:31 1.604E-07        3780  1.548E+06  2.450E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   7, of   20, at step time 1.750E-02
+   108268  2.000E-02 2.000E-02  00:02:59 1.606E-07        3780  1.412E+06  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   8, of   20, at step time 2.000E-02
+   123875  2.250E-02 2.250E-02  00:03:29 1.606E-07        3780  1.283E+06  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number   9, of   20, at step time 2.250E-02
+   139481  2.500E-02 2.500E-02  00:03:58 1.605E-07        3780  1.203E+06  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  10, of   20, at step time 2.500E-02
+   155088  2.750E-02 2.750E-02  00:04:27 1.606E-07        3780  1.146E+06  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  11, of   20, at step time 2.750E-02
+   170695  3.000E-02 3.000E-02  00:04:59 1.606E-07        3780  1.036E+06  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  12, of   20, at step time 3.000E-02
+   186301  3.250E-02 3.250E-02  00:05:30 1.605E-07        3780  9.687E+05  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  13, of   20, at step time 3.250E-02
+   201908  3.500E-02 3.500E-02  00:06:01 1.606E-07        3780  8.786E+05  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  14, of   20, at step time 3.500E-02
+   217386  3.750E-02 3.750E-02  00:06:35 1.637E-07       12530  6.796E+05  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  15, of   20, at step time 3.750E-02
+   232635  4.000E-02 4.000E-02  00:07:10 1.612E-07        3746  5.039E+05  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  16, of   20, at step time 4.000E-02
+   248548  4.250E-02 4.250E-02  00:07:48 1.532E-07       17393  3.286E+05  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  17, of   20, at step time 4.250E-02
+   265316  4.500E-02 4.500E-02  00:08:31 1.501E-07        8643  1.542E+05  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  18, of   20, at step time 4.500E-02
+   283134  4.750E-02 4.750E-02  00:09:16 1.306E-07         280  3.821E+04  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Output Field Frame Number  19, of   20, at step time 4.750E-02
+
+***WARNING: THE ANALYSIS REACHED A LARGE NUMBER OF INCREMENTS (300000), AND IT
+            MAY BE AFFECTED BY ROUND-OFF ERRORS. RUNNING THE DOUBLE PRECISION
+            EXECUTABLE IS RECOMMENDED.
+
+   302308  5.000E-02 5.000E-02  00:10:03 1.290E-07         280  5.727E+01  2.451E+06
+INSTANCE WITH CRITICAL ELEMENT: CRASHBOX_SHELL-1
+Restart Number  1 at 5.00000E-02
+Output Field Frame Number  20, of   20, at step time 5.000E-02
+  EXPLICIT EXECUTABLE TIME SUMMARY
+       USER TIME (SEC)      =   559.20
+       SYSTEM TIME (SEC)    =   43.400
+       WALLCLOCK TIME (SEC) =          603
+              INIT (SEC) =          0
+              MAIN (SEC) =        603
+
+  THE ANALYSIS HAS COMPLETED SUCCESSFULLY
+
