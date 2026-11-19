@@ -1,0 +1,4 @@
+tonnes- milimeter- second
+Young's mod.: in MPa
+density: 1 kg/mm3 = e-09 ton/mm3
+
